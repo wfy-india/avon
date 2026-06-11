@@ -8,7 +8,7 @@
     --card-foreground: 222.2 84% 4.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
-    --primary: 172.5 66% 50.4%; /* Teal 500 */
+    --primary: 153 50.8% 47.5%; /* Mint Green #3EB489 */
     --primary-foreground: 210 40% 98%;
     --secondary: 217.2 91.2% 59.8%; /* Blue 600 */
     --secondary-foreground: 222.2 47.4% 11.2%;
@@ -31,7 +31,7 @@
     --card-foreground: 210 40% 98%;
     --popover: 222.2 84% 7%;
     --popover-foreground: 210 40% 98%;
-    --primary: 172.5 66% 50.4%;
+    --primary: 153 50.8% 47.5%;
     --primary-foreground: 222.2 84% 4.9%;
     --secondary: 217.2 91.2% 59.8%;
     --secondary-foreground: 210 40% 98%;
@@ -86,11 +86,11 @@
 
 /* Glowing Elements */
 .glow-accent {
-  box-shadow: 0 0 40px -5px rgba(20, 184, 166, 0.3);
+  box-shadow: 0 0 40px -5px rgba(62, 180, 137, 0.3);
 }
 
 .dark .glow-accent {
-  box-shadow: 0 0 50px -5px rgba(20, 184, 166, 0.15);
+  box-shadow: 0 0 50px -5px rgba(62, 180, 137, 0.15);
 }
 
 /* Premium Scrollbar */

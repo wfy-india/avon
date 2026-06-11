@@ -4,6 +4,7 @@ import "./globals.css";
 import { Providers } from "./providers";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import FloatingEnquiry from "@/components/FloatingEnquiry";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -47,6 +48,7 @@ export default function RootLayout({
         <Providers>
           <Navbar />
           <main className="flex-1 flex flex-col">{children}</main>
+          <FloatingEnquiry />
           <Footer />
         </Providers>
       </body>
